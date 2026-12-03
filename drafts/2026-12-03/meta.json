@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-03",
+  "iso_week": 49,
+  "rotation_source": "S09",
+  "rotation_track": "dm-pack",
+  "model_text": "google/gemini-3.5-flash-lite",
+  "villain": "The Black-Box Brief",
+  "leland_cites": [
+    "L2S1"
+  ],
+  "fal_endpoint": "fal-ai/kling-video/v1.5/pro/image-to-video",
+  "article_word_count": 1150,
+  "note_to_day_map": {
+    "note-1.md": "Monday - Director",
+    "note-2.md": "Tuesday - Relator",
+    "note-3.md": "Wednesday - Intellectual",
+    "note-4.md": "Thursday - Validator",
+    "note-5.md": "Friday - Executive"
+  },
+  "source_urls": [
+    "https://www.americanbar.org/groups/professional_responsibility/publications/ethics_opinions/",
+    "https://www.nist.gov/itl/ai-risk-management-framework",
+    "https://www.jurist.org/"
+  ],
+  "status": "review-ready"
+}
