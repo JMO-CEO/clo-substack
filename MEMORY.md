@@ -17,7 +17,7 @@
 
 ## Top hooks that worked
 
-- (append one line per published piece: date, hook, saves or replies)
+- 2026-12-03, The Evidentiary Wall: Why AI Drafting Needs a Cryptographic Audit Trail, review-ready
 
 ## Pipeline facts
 
