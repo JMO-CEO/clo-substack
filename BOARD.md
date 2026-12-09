@@ -33,5 +33,5 @@ Scoreboard: seats this week 0, shipped this week 0, revenue this week $0.
 Rotation tracker (ISO week mod 4, one bonus brief per week):
 - Week 0 platform-brief: (pending)
 - Week 1 dm-pack: (pending)
-- Week 2 image-prompt-lab: (pending)
+- Week 2 image-prompt-lab: completed (2026-12-09 run)
 - Week 3 article-prompt-lab: (pending)

@@ -18,6 +18,7 @@
 ## Top hooks that worked
 
 - (append one line per published piece: date, hook, saves or replies)
+- 2026-12-09: THE 2027 LEGAL AI GATE: WHY YOUR AUTONOMOUS CONTRACT AGENT NEEDS A KILL SWITCH BEFORE TRIAL.
 
 ## Pipeline facts
 

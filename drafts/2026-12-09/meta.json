@@ -1,0 +1,40 @@
+{
+  "week": "2026-12-09",
+  "status": "review-ready",
+  "date": "2026-12-09",
+  "iso_week": 50,
+  "rotation_source": "S10",
+  "rotation_track": "image-prompt-lab",
+  "model_text": "google/gemini-3.5-flash-lite",
+  "villain": "Ghost Contract",
+  "leland_cites": ["L4S2"],
+  "fal_endpoint": "Kling 3 Pro / Seedance 2.0",
+  "word_counts": {
+    "article": 1015,
+    "notes": {
+      "note-1.md": 341,
+      "note-2.md": 343,
+      "note-3.md": 322,
+      "note-4.md": 308,
+      "note-5.md": 301
+    }
+  },
+  "note_to_day_map": {
+    "Monday": "Director",
+    "Tuesday": "Relator",
+    "Wednesday": "Intellectual",
+    "Thursday": "Validator",
+    "Friday": "Executive"
+  },
+  "source_urls": [
+    "https://www.americanbar.org/groups/professional_responsibility/publications/ethics_opinions/",
+    "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+    "https://www.calbar.ca.gov/Attorneys/Conduct-Discipline/Ethics/AI-Guidelines",
+    "https://support.anthropic.com/en/articles/7996895-api-data-privacy-and-compliance",
+    "https://modelcontextprotocol.io/",
+    "https://www.nist.gov/itl/ai-risk-management-framework",
+    "https://substack.com/",
+    "https://www.legalops.org/",
+    "https://codex.stanford.edu/"
+  ]
+}
